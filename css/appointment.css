@@ -1,0 +1,291 @@
+/* ============================================
+   MediCare+ Appointment Page Styles
+   ============================================ */
+
+/* --- Multi-Step Form --- */
+.appointment-container {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+/* Progress Bar */
+.form-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-3xl);
+  position: relative;
+}
+
+.progress-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  flex: 1;
+}
+
+.step-circle {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background: var(--bg-glass);
+  border: 2px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  margin-bottom: var(--space-sm);
+  transition: all var(--transition-base);
+}
+
+.progress-step.active .step-circle {
+  background: var(--gradient-primary);
+  border-color: transparent;
+  color: var(--white);
+  box-shadow: 0 0 20px rgba(0,119,182,0.3);
+}
+
+.progress-step.completed .step-circle {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--white);
+}
+
+.step-label {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+  text-align: center;
+  transition: color var(--transition-fast);
+}
+
+.progress-step.active .step-label,
+.progress-step.completed .step-label {
+  color: var(--text-primary);
+}
+
+/* Progress line connecting steps */
+.progress-line {
+  flex: 1;
+  height: 2px;
+  background: var(--border-color);
+  margin: 0 -20px;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+.progress-line .line-fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  width: 0%;
+  transition: width 0.5s ease;
+}
+
+/* Form Steps */
+.form-step {
+  display: none;
+  animation: fadeInUp 0.5s ease;
+}
+
+.form-step.active {
+  display: block;
+}
+
+.step-title {
+  font-size: var(--fs-xl);
+  margin-bottom: var(--space-sm);
+}
+
+.step-desc {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  margin-bottom: var(--space-2xl);
+}
+
+/* Department Selection Cards */
+.dept-selection-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.dept-select-card {
+  padding: var(--space-lg);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  transition: all var(--transition-base);
+}
+
+.dept-select-card:hover {
+  border-color: var(--primary);
+}
+
+.dept-select-card.selected {
+  border-color: var(--primary-light);
+  background: rgba(0,119,182,0.1);
+  box-shadow: 0 0 0 2px rgba(0,119,182,0.2);
+}
+
+.dept-select-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.dept-select-card.selected .dept-select-icon {
+  background: var(--gradient-primary);
+}
+
+.dept-select-info h4 {
+  font-size: var(--fs-sm);
+  margin-bottom: 2px;
+}
+
+.dept-select-info p {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+/* Doctor & Date Step */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+/* Time Slots */
+.time-slots {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.time-slot {
+  padding: 0.6rem;
+  text-align: center;
+  border-radius: var(--radius-md);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.time-slot:hover {
+  border-color: var(--primary);
+  color: var(--white);
+}
+
+.time-slot.selected {
+  background: var(--gradient-primary);
+  border-color: transparent;
+  color: var(--white);
+}
+
+.time-slot.unavailable {
+  opacity: 0.3;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+/* Navigation Buttons */
+.form-nav {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-2xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Success Screen */
+.success-screen {
+  text-align: center;
+  padding: var(--space-3xl) var(--space-xl);
+  animation: scaleIn 0.5s ease;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-full);
+  background: rgba(16,185,129,0.15);
+  border: 2px solid var(--success);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  margin: 0 auto var(--space-xl);
+  animation: scaleIn 0.5s ease 0.2s both;
+}
+
+.success-screen h2 {
+  font-size: var(--fs-2xl);
+  margin-bottom: var(--space-md);
+}
+
+.success-screen p {
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2xl);
+}
+
+.success-details {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  text-align: left;
+  margin-bottom: var(--space-2xl);
+}
+
+.success-detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--border-color);
+  font-size: var(--fs-sm);
+}
+
+.success-detail-row:last-child {
+  border-bottom: none;
+}
+
+.success-detail-row .label {
+  color: var(--text-muted);
+}
+
+.success-detail-row .value {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .dept-selection-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .time-slots {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .time-slots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

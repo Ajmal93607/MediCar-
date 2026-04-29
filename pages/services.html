@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore MediCare+ comprehensive medical services — Cardiology, Neurology, Orthopedics, Pediatrics, and more.">
+  <title>Our Services | MediCare+</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/services.css">
+</head>
+<body>
+
+  <div id="mainContent">
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span>Services</span>
+        </div>
+        <h1>Our Medical <span class="gradient-text">Services</span></h1>
+        <p>Comprehensive healthcare solutions powered by advanced technology and expert medical professionals.</p>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="section">
+      <div class="container">
+        <!-- Filter Bar -->
+        <div class="filter-bar reveal" id="serviceFilterBar">
+          <button class="filter-btn active" data-filter="all">All Services</button>
+          <button class="filter-btn" data-filter="general">General</button>
+          <button class="filter-btn" data-filter="specialist">Specialist</button>
+          <button class="filter-btn" data-filter="surgical">Surgical</button>
+          <button class="filter-btn" data-filter="diagnostic">Diagnostic</button>
+        </div>
+
+        <div class="services-full-grid stagger-children" id="servicesGrid">
+          <!-- Cards rendered by JS below -->
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-subtitle">FAQ</span>
+          <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+        </div>
+        <div class="faq-section">
+          <div class="faq-item glass-card">
+            <button class="faq-question">How do I book an appointment? <span class="faq-icon">+</span></button>
+            <div class="faq-answer"><div class="faq-answer-inner">You can book an appointment through our website by visiting the Appointment page, calling our helpline at +1 (555) 123-4567, or walking in during operating hours. Online booking is available 24/7.</div></div>
+          </div>
+          <div class="faq-item glass-card">
+            <button class="faq-question">What insurance plans do you accept? <span class="faq-icon">+</span></button>
+            <div class="faq-answer"><div class="faq-answer-inner">We accept most major insurance plans including Blue Cross, Aetna, UnitedHealth, Cigna, and Medicare. Please contact our billing department for specific coverage details.</div></div>
+          </div>
+          <div class="faq-item glass-card">
+            <button class="faq-question">Do you offer emergency services? <span class="faq-icon">+</span></button>
+            <div class="faq-answer"><div class="faq-answer-inner">Yes! Our emergency department operates 24/7, 365 days a year. We have a dedicated trauma team ready to handle all types of medical emergencies with rapid response times.</div></div>
+          </div>
+          <div class="faq-item glass-card">
+            <button class="faq-question">What are your operating hours? <span class="faq-icon">+</span></button>
+            <div class="faq-answer"><div class="faq-answer-inner">Our outpatient departments are open Monday to Saturday, 8:00 AM to 10:00 PM. Emergency services are available 24/7. Individual doctor schedules may vary.</div></div>
+          </div>
+          <div class="faq-item glass-card">
+            <button class="faq-question">Can I get a second opinion? <span class="faq-icon">+</span></button>
+            <div class="faq-answer"><div class="faq-answer-inner">Absolutely. We encourage patients to seek second opinions. You can book a consultation with any of our specialists, and we'll review your existing medical records and provide an independent assessment.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script>
+    // ─── Services Data & Rendering ───
+    const servicesData = [
+      { icon: '❤️', name: 'Cardiology', cat: 'specialist', price: 'From $150', desc: 'Comprehensive heart care including ECG, echocardiography, angioplasty, and cardiac rehabilitation programs.' },
+      { icon: '🧠', name: 'Neurology', cat: 'specialist', price: 'From $200', desc: 'Expert care for brain and nervous system disorders including stroke treatment, epilepsy management, and neurosurgery.' },
+      { icon: '🦴', name: 'Orthopedics', cat: 'surgical', price: 'From $180', desc: 'Joint replacement, sports medicine, fracture care, and physical rehabilitation with minimally invasive techniques.' },
+      { icon: '👶', name: 'Pediatrics', cat: 'general', price: 'From $80', desc: 'Complete child healthcare from newborn care to adolescent medicine including vaccinations and developmental screening.' },
+      { icon: '🧪', name: 'Dermatology', cat: 'specialist', price: 'From $120', desc: 'Skin care solutions including acne treatment, laser therapy, skin cancer screening, and cosmetic procedures.' },
+      { icon: '👁️', name: 'Ophthalmology', cat: 'surgical', price: 'From $100', desc: 'Vision care including LASIK surgery, cataract removal, glaucoma treatment, and comprehensive eye exams.' },
+      { icon: '🦷', name: 'Dental Care', cat: 'general', price: 'From $60', desc: 'Complete dental services from routine cleaning to cosmetic dentistry, implants, and orthodontics.' },
+      { icon: '🧬', name: 'Oncology', cat: 'specialist', price: 'From $300', desc: 'Cancer diagnosis and treatment including chemotherapy, radiation therapy, and immunotherapy with compassionate care.' },
+      { icon: '🫁', name: 'Pulmonology', cat: 'specialist', price: 'From $140', desc: 'Respiratory care for asthma, COPD, lung infections, sleep apnea, and pulmonary rehabilitation.' },
+      { icon: '🔬', name: 'Laboratory', cat: 'diagnostic', price: 'From $30', desc: 'Advanced diagnostic lab with blood tests, pathology, microbiology, and genetic testing with rapid results.' },
+      { icon: '📷', name: 'Radiology', cat: 'diagnostic', price: 'From $100', desc: 'Complete imaging services including X-ray, MRI, CT scan, ultrasound, and PET scan diagnostics.' },
+      { icon: '🧘', name: 'Psychiatry', cat: 'specialist', price: 'From $130', desc: 'Mental health services including therapy, counseling, medication management for anxiety, depression, and PTSD.' },
+    ];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('servicesGrid');
+      const filters = document.querySelectorAll('.filter-btn');
+
+      function renderServices(filter = 'all') {
+        const data = filter === 'all' ? servicesData : servicesData.filter(s => s.cat === filter);
+        grid.innerHTML = data.map(s => `
+          <div class="service-full-card glass-card" data-cat="${s.cat}">
+            <div class="sfc-icon">${s.icon}</div>
+            <div class="sfc-category">${s.cat}</div>
+            <h3>${s.name}</h3>
+            <p>${s.desc}</p>
+            <div class="sfc-footer">
+              <span class="sfc-price">${s.price}</span>
+              <span class="sfc-link">Details →</span>
+            </div>
+          </div>
+        `).join('');
+
+        // Re-trigger stagger animation
+        grid.classList.remove('active');
+        requestAnimationFrame(() => grid.classList.add('active'));
+
+        // Service detail modal
+        grid.querySelectorAll('.service-full-card').forEach((card, i) => {
+          card.addEventListener('click', () => {
+            const s = (filter === 'all' ? servicesData : data)[i];
+            showServiceModal(s);
+          });
+        });
+      }
+
+      filters.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filters.forEach(f => f.classList.remove('active'));
+          btn.classList.add('active');
+          renderServices(btn.dataset.filter);
+        });
+      });
+
+      renderServices();
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-question').forEach(q => {
+        q.addEventListener('click', () => {
+          const item = q.parentElement;
+          const isActive = item.classList.contains('active');
+          document.querySelectorAll('.faq-item').forEach(fi => fi.classList.remove('active'));
+          if (!isActive) item.classList.add('active');
+        });
+      });
+    });
+
+    function showServiceModal(service) {
+      let backdrop = document.getElementById('serviceModalBackdrop');
+      let modal = document.getElementById('serviceModal');
+
+      if (!backdrop) {
+        backdrop = document.createElement('div');
+        backdrop.className = 'modal-backdrop';
+        backdrop.id = 'serviceModalBackdrop';
+        document.body.appendChild(backdrop);
+      }
+      if (!modal) {
+        modal = document.createElement('div');
+        modal.className = 'modal';
+        modal.id = 'serviceModal';
+        document.body.appendChild(modal);
+      }
+
+      modal.innerHTML = `
+        <div class="modal-header">
+          <h3>${service.name}</h3>
+          <button class="modal-close" id="closeServiceModal">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="service-detail-content">
+            <div class="service-detail-icon">${service.icon}</div>
+            <p style="color:var(--text-secondary);line-height:1.8;">${service.desc}</p>
+            <div>
+              <h4>What's Included</h4>
+              <ul>
+                <li>Initial consultation & assessment</li>
+                <li>Diagnostic tests & imaging</li>
+                <li>Treatment plan & follow-up</li>
+                <li>24/7 post-care support</li>
+              </ul>
+            </div>
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:1rem;background:var(--bg-glass);border-radius:var(--radius-md);">
+              <div><span style="color:var(--text-muted);font-size:0.85rem;">Starting from</span><br><strong style="font-size:1.25rem;color:var(--accent);">${service.price}</strong></div>
+              <a href="appointment.html" class="btn btn-primary">Book Now</a>
+            </div>
+          </div>
+        </div>
+      `;
+
+      requestAnimationFrame(() => {
+        backdrop.classList.add('active');
+        modal.classList.add('active');
+      });
+
+      function close() {
+        backdrop.classList.remove('active');
+        modal.classList.remove('active');
+      }
+      document.getElementById('closeServiceModal').addEventListener('click', close);
+      backdrop.addEventListener('click', close);
+    }
+  </script>
+</body>
+</html>

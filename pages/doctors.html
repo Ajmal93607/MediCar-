@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet our team of expert doctors at MediCare+. Search by specialty and book appointments with top medical professionals.">
+  <title>Our Doctors | MediCare+</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/doctors.css">
+</head>
+<body>
+
+  <div id="mainContent">
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span>Doctors</span>
+        </div>
+        <h1>Meet Our <span class="gradient-text">Expert Doctors</span></h1>
+        <p>Our team of board-certified specialists are dedicated to providing you with the highest quality healthcare.</p>
+      </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Search -->
+        <div class="doctors-controls reveal">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="doctorSearch" class="form-input" placeholder="Search doctors by name or specialty..." style="padding-left:3rem;">
+          </div>
+        </div>
+
+        <!-- Department Tabs -->
+        <div class="dept-tabs reveal">
+          <button class="dept-tab active" data-dept="all">All Departments</button>
+          <button class="dept-tab" data-dept="cardiology">Cardiology</button>
+          <button class="dept-tab" data-dept="neurology">Neurology</button>
+          <button class="dept-tab" data-dept="pediatrics">Pediatrics</button>
+          <button class="dept-tab" data-dept="orthopedics">Orthopedics</button>
+          <button class="dept-tab" data-dept="dermatology">Dermatology</button>
+          <button class="dept-tab" data-dept="general">General</button>
+          <button class="dept-tab" data-dept="ophthalmology">Ophthalmology</button>
+          <button class="dept-tab" data-dept="dental">Dental</button>
+          <button class="dept-tab" data-dept="psychiatry">Psychiatry</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="doctors-grid stagger-children" id="doctorsGrid">
+          <!-- Rendered by JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section reveal" style="padding-bottom:var(--space-4xl);">
+      <div class="container">
+        <div style="text-align:center;padding:3rem;background:var(--gradient-card);border:1px solid var(--border-color);border-radius:var(--radius-xl);">
+          <h2 style="font-size:clamp(1.5rem,3vw,2rem);margin-bottom:0.75rem;">Can't Find Your Specialist?</h2>
+          <p style="color:var(--text-secondary);margin-bottom:1.5rem;">Contact us and we'll help you find the right doctor for your needs.</p>
+          <a href="contact.html" class="btn btn-primary">Contact Us →</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/doctors.js"></script>
+</body>
+</html>

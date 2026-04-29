@@ -1,0 +1,198 @@
+/* ============================================
+   MediCare+ Contact Page Styles
+   ============================================ */
+
+/* --- Contact Layout --- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+/* --- Contact Info --- */
+.contact-info-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-2xl);
+}
+
+.contact-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+}
+
+.cic-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: var(--radius-md);
+  background: var(--gradient-card);
+  border: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  transition: all var(--transition-base);
+}
+
+.contact-info-card:hover .cic-icon {
+  background: var(--gradient-primary);
+  border-color: transparent;
+}
+
+.cic-content h4 {
+  font-size: var(--fs-sm);
+  margin-bottom: 0.2rem;
+}
+
+.cic-content p {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.cic-content a {
+  color: var(--primary-light);
+}
+
+.cic-content a:hover {
+  color: var(--accent);
+}
+
+/* Hours Card */
+.hours-card {
+  padding: var(--space-xl);
+  margin-bottom: var(--space-2xl);
+}
+
+.hours-card h3 {
+  font-size: var(--fs-lg);
+  margin-bottom: var(--space-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.hours-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.hours-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--fs-sm);
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hours-item:last-child {
+  border-bottom: none;
+}
+
+.hours-item .day {
+  color: var(--text-secondary);
+}
+
+.hours-item .time {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* Social Links */
+.social-section h3 {
+  font-size: var(--fs-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.social-links-grid {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.social-link-card {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  transition: all var(--transition-base);
+}
+
+.social-link-card:hover {
+  transform: translateY(-3px) scale(1.1);
+}
+
+/* --- Contact Form --- */
+.contact-form-card {
+  padding: var(--space-2xl);
+}
+
+.contact-form-card h2 {
+  font-size: var(--fs-xl);
+  margin-bottom: var(--space-sm);
+}
+
+.contact-form-card > p {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  margin-bottom: var(--space-2xl);
+}
+
+.contact-form .form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+/* --- Map Section --- */
+.map-section {
+  margin-top: var(--space-section);
+}
+
+.map-wrapper {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  height: 400px;
+  background: var(--bg-glass);
+  position: relative;
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  color: var(--text-muted);
+}
+
+.map-placeholder .map-icon {
+  font-size: 3rem;
+  opacity: 0.5;
+}
+
+.map-placeholder p {
+  font-size: var(--fs-sm);
+}
+
+@media (max-width: 900px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-form .form-row {
+    grid-template-columns: 1fr;
+  }
+}
